@@ -1,0 +1,3 @@
+Sample store policy
+The refund period is 30 days from purchase. A receipt is required.
+
